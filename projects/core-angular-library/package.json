@@ -1,6 +1,6 @@
 {
   "name": "@frank.md93/core-angular-library",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Angular shared library for Module Federation micro-frontends: dynamic loaders, HTTP layer with caching, auth utilities and Bootstrap Italia UI models.",
   "author": "Francesco Murador",
   "license": "MIT",

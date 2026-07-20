@@ -5,6 +5,24 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2026-07-20
+
+### Fixed
+
+- CI/publish workflows now install the library's own dependencies
+  (`leaflet`, `ng2-pdfjs-viewer`, `luxon`, types) inside
+  `projects/core-angular-library` before building — the build failed with
+  `TS2307: Cannot find module` because those deps live in the library
+  package, not the workspace root.
+- Rewrote `resolved` URLs in the root lockfile (`chart.js`, `@kurkle/color`)
+  from the internal Nexus registry to the public npm registry, which made
+  `npm ci` time out in CI.
+
+### Changed
+
+- Regenerated `projects/core-angular-library/package-lock.json` under the
+  correct `@frank.md93` scope (was a stale `@sistinf/0.3.23` artifact).
+
 ## [0.1.0] - 2026-07-20
 
 First public open-source release under the `@frank.md93` scope.
