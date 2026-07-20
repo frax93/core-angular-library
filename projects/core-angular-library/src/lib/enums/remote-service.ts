@@ -1,0 +1,17 @@
+export enum RemoteService {
+  AuthenticationInterceptor = 'AuthenticationInterceptor',
+  AuthenticationService = 'AuthenticationService',
+  HttpClientService = 'HttpClientService',
+  HttpErrorInterceptor = 'HttpErrorInterceptor',
+  HttpLoadingInterceptor = 'HttpLoadingInterceptor',
+  HttpLoadingService = 'HttpLoadingService',
+  LocalStorageService = 'LocalStorageService',
+  EventBusService = 'EventBus',
+  ResponseService = 'ResponseService',
+  ObjectExtensionsService = 'ObjectExtensionsService',
+  GlobalErrorHandler = 'GlobalErrorHandler',
+  AuthorizationService = 'AuthorizationService',
+  AuthorizationGuard = 'AuthorizationGuard',
+  AuthenticationGuard = 'AuthenticationGuard',
+  AbilityService = 'AbilityService',
+}

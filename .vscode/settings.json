@@ -1,0 +1,20 @@
+{
+  "terminal.integrated.profiles.osx": {
+    "bash": {
+      "path": "bash",
+      "env": {
+        "NVM_DIR": "/Users/francescomurador/.nvm",
+        "PATH": "/Users/francescomurador/.nvm/versions/node/v20.18.0/bin:${env:PATH}"
+      }
+    },
+    "zsh": {
+      "path": "zsh",
+      "env": {
+        "NVM_DIR": "/Users/francescomurador/.nvm",
+        "PATH": "/Users/francescomurador/.nvm/versions/node/v20.18.0/bin:${env:PATH}"
+      }
+    }
+  },
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "eslint.nodePath": "/Users/francescomurador/.nvm/versions/node/v20.18.0/lib/node_modules"
+}

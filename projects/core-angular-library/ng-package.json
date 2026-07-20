@@ -1,0 +1,17 @@
+{
+  "$schema": "../../node_modules/ng-packagr/ng-package.schema.json",
+  "dest": "../../dist/core-angular-library",
+  "lib": {
+    "entryFile": "src/public-api.ts",
+    "styleIncludePaths": [
+      "src/lib/styles"
+    ]
+  },
+  "allowedNonPeerDependencies": [
+    "luxon"
+  ],
+  "assets": [
+    "node_modules/bootstrap-italia/dist/css/bootstrap-italia.min.css",
+    "src/styles/bootstrap-italia-custom.scss"
+  ]
+}

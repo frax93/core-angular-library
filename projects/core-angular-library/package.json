@@ -1,0 +1,49 @@
+{
+  "name": "@frank.md93/core-angular-library",
+  "version": "0.1.0",
+  "description": "Angular shared library for Module Federation micro-frontends: dynamic loaders, HTTP layer with caching, auth utilities and Bootstrap Italia UI models.",
+  "author": "Francesco Murador",
+  "license": "MIT",
+  "homepage": "https://github.com/frax93/core-angular-library#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frax93/core-angular-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/frax93/core-angular-library/issues"
+  },
+  "keywords": [
+    "angular",
+    "angular-library",
+    "module-federation",
+    "micro-frontends",
+    "bootstrap-italia",
+    "typescript",
+    "ng-packagr"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@angular-architects/module-federation-tools": "^20.0.0",
+    "@angular/common": ">=18.2.0",
+    "@angular/core": ">=18.2.0",
+    "@types/luxon": "^3.4.2",
+    "luxon": "^3.6.1",
+    "chart.js": "^4.5.1",
+    "leaflet": "^1.9.4",
+    "ng2-pdfjs-viewer": "^25.0.18"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.21",
+    "@types/luxon": "^3.4.2",
+    "luxon": "^3.6.1"
+  }
+}
