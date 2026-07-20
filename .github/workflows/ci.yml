@@ -24,6 +24,10 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Install library dependencies
+        run: npm ci
+        working-directory: projects/core-angular-library
+
       - name: Lint
         run: npm run lint
 
